@@ -233,7 +233,7 @@ export default function HigherEdPage() {
         </div>
       </Section>
 
-      <Section tone="indigo">
+      <Section tone="indigo" className="!bg-[#292854]">
         <SectionHeading
           eyebrow="Supporting adoption"
           title="Mechanisms that support rollout — not a guarantee of it."
